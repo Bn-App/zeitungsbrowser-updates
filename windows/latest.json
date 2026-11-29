@@ -1,0 +1,8 @@
+{
+  "version": "0.7.0",
+  "file": "windows/app.asar",
+  "sha256": "c3cb3b3e909f82ec823ec70020931261412ccf2099cd8fd56c4904a675d15928",
+  "signature": "IU6KjyFUCSRZQcU/uMG2znUyB6zR5XN7QQW6vdUCPQDoHF1f5qwIvS1ZzVq7/Z5TA/uJk29gCXDyg+jtx0EUCw==",
+  "date": "2026-11-29",
+  "notes": "Erste Version mit Selbst-Update"
+}
