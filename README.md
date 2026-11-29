@@ -6,7 +6,9 @@
 - `windows/latest.json` – aktuelle Version, SHA-256 und Ed25519-Signatur
 - `windows/app.asar` – das Update (ersetzt die Programmlogik)
 - `tools/publish.js` – signiert ein neues Update und schreibt `latest.json`
-- `android/` – folgt
+- `android/latest.json` – aktuelle Android-Version, SHA-256 und Ed25519-Signatur
+- `android/Zeitungsbrowser.apk` – die Android-App (komplette APK)
+- `tools/publish-android.js` – signiert ein neues Android-Update und schreibt `android/latest.json`
 
 ## So prüft das Programm
 Einmal pro Woche (oder per Klick auf die Versionsnummer unten rechts) lädt es
@@ -18,6 +20,18 @@ Ohne gültige Signatur wird nichts übernommen.
 ## Neues Update veröffentlichen
 1. Version in `package.json` des Quellcodes erhöhen, `npx electron-builder --win dir` ausführen.
 2. `node tools/publish.js <version> <dist/win-unpacked/resources/app.asar> <zeitungsbrowser-update-schluessel.pem> "Hinweis"`
+3. Committen und pushen.
+
+## Android
+Die App prüft einmal pro Woche (oder über Menü ⋮ → „nach Updates suchen“)
+`android/latest.json`. Ist die Version neuer, lädt sie die APK und prüft SHA-256,
+Ed25519-Signatur (gleicher Schlüssel wie Windows), Paketname, Versionsnummer und
+das App-Signaturzertifikat. Installiert wird über den System-Installer, sobald
+man die App verlässt.
+
+Neues Android-Update veröffentlichen:
+1. `android:versionName` in `AndroidManifest.xml` des Quellcodes erhöhen, `bash build.sh` ausführen.
+2. `node tools/publish-android.js <version> <Zeitungsbrowser.apk> <zeitungsbrowser-update-schluessel.pem> "Hinweis"`
 3. Committen und pushen.
 
 Der private Schlüssel gehört **nicht** in dieses Repository.

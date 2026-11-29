@@ -1,0 +1,8 @@
+{
+  "version": "0.7.0",
+  "file": "android/Zeitungsbrowser.apk",
+  "sha256": "93942f42b219df2e385c7dc3f3a8f78c4ffdca755e1fdc4747bba08e2282430d",
+  "signature": "bIA20QWAJmIr51vyU74zwqAqGdFv6ov9ErAV+fLs17MPVN7t9ZJyCmlbxXjhKySaTsJpgtctD6Zpv/5dEArWAQ==",
+  "date": "2026-11-29",
+  "notes": "Erste Android-Version mit Selbst-Update"
+}
