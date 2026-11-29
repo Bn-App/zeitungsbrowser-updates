@@ -1,8 +1,8 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "file": "android/Zeitungsbrowser.apk",
-  "sha256": "b92d3ad76b503981e282008a7c7848ab2fb3e022aff03846c1989a8a322f06fb",
-  "signature": "qpOmIhMJnJn5v+2ZwOmBAQfWfFiRrQ0ugQUGRsQvXlXo8gyI0fiNmb+xsthsVxp/MRIcbQSE417ZsE/KFQERCA==",
+  "sha256": "7185fa20df450ee0aa89cec0c93802b961b5944f504e081927e373ab7c6984e1",
+  "signature": "khEx+C0fM07CjEfDGC1lPD14NP988knGP/+v5QWRhS1Q7U0k9FrR0QA+eWNx9+GfL3vXmanJea5nfF35pHYdDQ==",
   "date": "2026-11-29",
-  "notes": "Knopf „Suchen“ immer sichtbar"
+  "notes": "Suche Schritt 1 nur im passenden Medium"
 }

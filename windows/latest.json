@@ -1,8 +1,8 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "file": "windows/app.asar",
-  "sha256": "056dff797fbcc94a667589e2ad4376d9b86b7e4466cc91e6a84969da9b087186",
-  "signature": "luQFQXx7gmUEo1oRjPkTyeteSB+aog/NcXcNjrQxYqzJMfayqipB4/2AxGGzA4UKvNCO8zirp3Sg8U7Fo/8XAQ==",
+  "sha256": "d947ddcd8c498f6a60923cf9dcb6967dabbf385f8df91251d0ee02681eb2dbc6",
+  "signature": "Cu6O+wbzkDY2HK9pY37ewJa89oVTPhbnTe7eMmtkRuclyTayXmm9v6au1faxpHuB/nv03pNKcGoNfI8TUV9fAw==",
   "date": "2026-11-29",
-  "notes": "Presseportal-Suche hervorgehoben"
+  "notes": "Suche Schritt 1 nur im passenden Medium"
 }
