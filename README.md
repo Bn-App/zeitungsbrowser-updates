@@ -22,6 +22,11 @@ Ohne gültige Signatur wird nichts übernommen.
 2. `node tools/publish.js <version> <dist/win-unpacked/resources/app.asar> <zeitungsbrowser-update-schluessel.pem> "Hinweis"`
 3. Committen und pushen.
 
+## Mac
+Die Mac-Version nutzt dieselben Update-Dateien wie Windows (`windows/latest.json`, `windows/app.asar`) –
+die `app.asar` enthält nur JavaScript und läuft auf beiden Systemen. Updates landen in
+`~/Library/Application Support/zeitungsbrowser/updates/`.
+
 ## Android
 Die App prüft einmal pro Woche (oder über Menü ⋮ → „nach Updates suchen“)
 `android/latest.json`. Ist die Version neuer, lädt sie die APK und prüft SHA-256,

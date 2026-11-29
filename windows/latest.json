@@ -1,8 +1,8 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "file": "windows/app.asar",
-  "sha256": "d947ddcd8c498f6a60923cf9dcb6967dabbf385f8df91251d0ee02681eb2dbc6",
-  "signature": "Cu6O+wbzkDY2HK9pY37ewJa89oVTPhbnTe7eMmtkRuclyTayXmm9v6au1faxpHuB/nv03pNKcGoNfI8TUV9fAw==",
+  "sha256": "a44bbdb405627bbc1c943c9c5cfbea22b537c6fc0f1fffef35e658f24a4f7d5e",
+  "signature": "NQbGBWNt+ezkX+UOUnYGJK/gw0wVndL52Op0InSydUpu2PJY9Mh/EcZymSGaUf5S618hlkWGbhp6ZeS5uro9BQ==",
   "date": "2026-11-29",
-  "notes": "Suche Schritt 1 nur im passenden Medium"
+  "notes": "Suche nach sichtbarer Überschrift, passender Treffer wird geöffnet"
 }
