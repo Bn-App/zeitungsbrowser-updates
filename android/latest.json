@@ -1,8 +1,8 @@
 {
-  "version": "0.7.5",
+  "version": "0.7.6",
   "file": "android/Zeitungsbrowser.apk",
-  "sha256": "729cdab4b64ffcb59528e083499eeb0660f5777325d74f90a8664e2c9627f2b3",
-  "signature": "GQBrrzAR9QnjE9jrSb2XhQPnB35/EUdeEAhAUEUH4qH47Pofdv0K1ExZMXUTkOpm+bD3CiZxG+k7PhPb7574BQ==",
+  "sha256": "684171131ff1078a7b675b5c16775b823a95841d6ddefd56541b74b2e7e5b900",
+  "signature": "XSlUFjp1ZBtnIo8yW/2mrxrJxUKGLymZn00+2iSXGJ9JWOgLKkyjnetrt5xE4dwpnP61S1f+G5xTvhBLYeWZBQ==",
   "date": "2026-11-29",
-  "notes": "PDF-Download aus dem Presseportal"
+  "notes": "PDF-Download: neue Fenster und Presseportal-Dateien"
 }
