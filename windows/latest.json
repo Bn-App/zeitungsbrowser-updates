@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "file": "windows/app.asar",
-  "sha256": "c3cb3b3e909f82ec823ec70020931261412ccf2099cd8fd56c4904a675d15928",
-  "signature": "IU6KjyFUCSRZQcU/uMG2znUyB6zR5XN7QQW6vdUCPQDoHF1f5qwIvS1ZzVq7/Z5TA/uJk29gCXDyg+jtx0EUCw==",
+  "sha256": "056dff797fbcc94a667589e2ad4376d9b86b7e4466cc91e6a84969da9b087186",
+  "signature": "luQFQXx7gmUEo1oRjPkTyeteSB+aog/NcXcNjrQxYqzJMfayqipB4/2AxGGzA4UKvNCO8zirp3Sg8U7Fo/8XAQ==",
   "date": "2026-11-29",
-  "notes": "Erste Version mit Selbst-Update"
+  "notes": "Presseportal-Suche hervorgehoben"
 }

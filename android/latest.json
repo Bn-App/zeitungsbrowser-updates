@@ -1,8 +1,8 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "file": "android/Zeitungsbrowser.apk",
-  "sha256": "d6448eb2af3db1189c7393ddb5a62e723cdd6995bb029fcbe9219825928b5ce1",
-  "signature": "Ramijs9Rousd7DjpAi/cR9g6xSlePYx3ycgN2BOHr/Qdfu3sGNQCO2KJjmAmJPeQJv+H+cMmrikf6kxywtMXBw==",
+  "sha256": "b92d3ad76b503981e282008a7c7848ab2fb3e022aff03846c1989a8a322f06fb",
+  "signature": "qpOmIhMJnJn5v+2ZwOmBAQfWfFiRrQ0ugQUGRsQvXlXo8gyI0fiNmb+xsthsVxp/MRIcbQSE417ZsE/KFQERCA==",
   "date": "2026-11-29",
-  "notes": "Gestufte Suche (Überschrift, Autor/in, Stichwörter), Auto-Suche standardmäßig aus, neuer App-Schlüssel"
+  "notes": "Knopf „Suchen“ immer sichtbar"
 }
