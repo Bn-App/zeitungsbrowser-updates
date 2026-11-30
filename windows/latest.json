@@ -1,8 +1,8 @@
 {
-  "version": "0.7.6",
+  "version": "0.7.7",
   "file": "windows/app.asar",
-  "sha256": "d8a1c5c7e22b10e746c3f1af3169c5d4919b28fa4d9b40ab244e4f74936e6eb5",
-  "signature": "YZxcc+2G87SqTMBxxAfFysnTwfvzk1CNLAfV7uMW/YL9bJl/1qgBAf3WxLClbRg7NLlPZuQQKlYeef5qMwL1Dg==",
+  "sha256": "fa4bb06f12bf311ec8f4dd89382637b7310f10788f9be0528237b96f48a3ab15",
+  "signature": "RSZmJxdjuMEpUvCdlPelfVLFH82zLOth6+Uk9VwyheEysPfkqgXlGKKl0P74lil8sfTZQeYNSobu/fW/sClICg==",
   "date": "2026-11-30",
-  "notes": "Suche hängt nicht mehr an der Medienauswahl, SHZ-Filter"
+  "notes": "Suche klappt beim ersten Klick zuverlässiger"
 }
