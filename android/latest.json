@@ -1,8 +1,8 @@
 {
-  "version": "0.7.8",
+  "version": "0.7.10",
   "file": "android/Zeitungsbrowser.apk",
-  "sha256": "d8005e7ff4585c286b55cad902a7c149396e253e2cdfad7c9678f1c1d5343fc2",
-  "signature": "kaLxf2adNwgxrCqBX3t4jXYBAHj3TI4TgI0y7RojA6HETfO43F5AOph5KV4BS5Sm+0BKnTVTyEAkHBUEda9UCQ==",
+  "sha256": "0b37ad5473f0bc9008285b28ef198eab858c06285868e28bd83e76670cf15204",
+  "signature": "XifUMmdGF3yMC8wVZf3Fz0hkb/Ee4/4vyMOyfmRUzKjTYThjtwCGvT/FK1uprElkB/zQW1OPBYzYWrX2Q9ZKCw==",
   "date": "2026-11-30",
-  "notes": "SHZ hinzugefügt"
+  "notes": "Suche hängt nicht mehr an der Medienauswahl, SHZ-Filter"
 }
